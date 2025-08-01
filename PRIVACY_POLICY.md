@@ -71,7 +71,6 @@ Si realizamos cambios a esta política de privacidad, actualizaremos la fecha de
 
 Si tienes preguntas sobre esta política de privacidad o sobre la extensión, puedes contactarnos a través de:
 
-- **GitHub**: [Repositorio del proyecto](https://github.com/tu-usuario/w-my-ip)
 - **Issues**: Puedes crear un issue en el repositorio para cualquier pregunta o sugerencia
 
 ## Jurisdicción
