@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Y mi IP?</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="icon">⚡</div>
+            <h1>¿Y mi IP?</h1>
+        </div>
+        
+        <div class="ip-section">
+            <div class="ip-label">&gt; IP Address:</div>
+            <div class="ip-display" id="ipDisplay">
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <span>Scanning network...</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="info-section" id="infoSection" style="display: none;">
+            <div class="info-item">
+                <span class="info-label">&gt; Location:</span>
+                <span class="info-value" id="location">-</span>
+            </div>
+            <div class="info-item">
+                <span class="info-label">&gt; Provider:</span>
+                <span class="info-value" id="isp">-</span>
+            </div>
+        </div>
+        
+        <div class="actions">
+            <button class="btn-copy" id="copyBtn">
+                <span class="btn-icon">[C]</span>
+                Copy
+            </button>
+            <button class="btn-refresh" id="refreshBtn">
+                <span class="btn-icon">[R]</span>
+                Refresh
+            </button>
+        </div>
+        
+        <div class="coffee-section">
+            <button class="btn-coffee" id="coffeeBtn">
+                <span class="btn-icon">☕</span>
+                Buy me a coffee
+            </button>
+        </div>
+        
+        <div class="footer">
+            <small>Network Analysis Tool v1.0</small>
+        </div>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
